@@ -4,7 +4,7 @@ interface Props {
 
 const UpcomingCard = ({ title }: Props) => {
   return (
-    <div className="w-[412px] h-[230px] rounded-[10px] border border-[#FFFFFF30] bg-[#171717] p-5">
+    <div className="w-full h-[230px] rounded-[10px] border border-[#FFFFFF30] bg-[#171717] p-5">
 
       <h3 className="text-[30px] text-white font-medium">
         {title}

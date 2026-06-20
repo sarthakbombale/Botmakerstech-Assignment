@@ -35,17 +35,7 @@ const Journey = () => {
   ];
 
   return (
-    <section
-  className="
-    w-[1440px]
-    h-[683px]
-    rounded-[10px]
-    bg-black
-    mx-auto
-    pt-[60px]
-    text-white
-  "
->
+    <section className="w-full max-w-[1200px] mx-auto rounded-[10px] bg-black pt-[60px] text-white px-6 md:px-0">
 
       {/* USER JOURNEY */}
 
@@ -85,27 +75,14 @@ const Journey = () => {
 
       {/* Steps */}
 
-      <div className="relative flex justify-center gap-16 mt-20">
+      <div className="relative flex flex-col items-center gap-16 mt-20 lg:flex-row lg:justify-center">
 
         {/* Horizontal Blue Line */}
 
-        <div
-          className="
-          absolute
-          top-[70px]
-          left-[14%]
-          w-[72%]
-          h-[4px]
-          bg-[#1F1FFF]
-          z-0
-        "
-        ></div>
+        <div className="hidden lg:block absolute top-[70px] left-[14%] w-[72%] h-[4px] bg-[#1F1FFF] z-0" />
 
         {steps.map((item, index) => (
-          <div
-            key={index}
-            className="flex flex-col items-center relative z-10"
-          >
+          <div key={index} className="flex flex-col items-center relative z-10">
 
             {/* Outer Circle */}
 
@@ -162,17 +139,7 @@ const Journey = () => {
 
             {/* Title */}
 
-            <p
-              className="
-              text-center
-              text-[26px]
-              font-medium
-              leading-[100%]
-              tracking-[0.02em]
-              w-[180px]
-              mt-4
-            "
-            >
+            <p className="text-center text-[24px] md:text-[26px] font-medium leading-[110%] tracking-[0.02em] max-w-[220px] mt-4">
               {item.title}
             </p>
 

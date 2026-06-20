@@ -1,6 +1,6 @@
 const LiveNowCard = () => {
   return (
-    <div className="w-[480px] h-[480px] rounded-[10px] border border-[#FFFFFF30] bg-[#171717] p-5 overflow-hidden">
+    <div className="w-full h-[480px] max-w-full rounded-[10px] border border-[#FFFFFF30] bg-[#171717] p-5 overflow-hidden">
 
       <div className="flex justify-between items-start">
         <div>

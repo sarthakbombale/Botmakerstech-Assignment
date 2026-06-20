@@ -28,17 +28,7 @@ const features = [
 
 const About = () => {
   return (
-    <section
-      className="
-      w-full
-      max-w-[1440px]
-      bg-[#161616]
-      mx-auto
-      px-[60px]
-      py-20
-      text-white
-    "
-    >
+    <section className="w-full max-w-[1440px] bg-[#161616] mx-auto px-6 md:px-[60px] py-20 text-white">
       {/* Heading */}
 
       <h2
@@ -55,18 +45,15 @@ const About = () => {
 
       {/* Features + Image */}
 
-      <div className="flex justify-between items-center mt-20">
+      <div className="flex flex-col gap-12 mt-20 lg:flex-row lg:items-center lg:justify-between">
 
         {/* Left Side */}
 
-        <div className="grid grid-cols-2 gap-x-32 gap-y-20">
+        <div className="grid grid-cols-1 gap-y-10 lg:grid-cols-2 lg:gap-x-32">
 
           {features.map((item) => (
 
-            <div
-              key={item.no}
-              className="max-w-[420px]"
-            >
+            <div key={item.no} className="w-full max-w-[420px]">
 
               {/* Number */}
 
@@ -120,11 +107,7 @@ const About = () => {
         <img
           src="/about-image.png"
           alt="Botleague Illustration"
-          className="
-            w-[375px]
-            h-[386px]
-            object-contain
-          "
+          className="w-full max-w-[375px] h-auto object-contain mx-auto lg:mx-0"
         />
 
       </div>

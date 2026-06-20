@@ -1,6 +1,6 @@
 const PastResults = () => {
   return (
-    <div className="w-[409px] h-[480px] rounded-[10px] border border-[#FFFFFF30] bg-[#171717] p-5">
+    <div className="w-full h-[480px] rounded-[10px] border border-[#FFFFFF30] bg-[#171717] p-5">
 
       {[1, 2, 3].map((item) => (
 
