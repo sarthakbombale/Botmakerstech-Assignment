@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-orbitron: "Orbitron", sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  background-color: #090909;
+  font-family: var(--font-orbitron);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #090909;
+  color: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
